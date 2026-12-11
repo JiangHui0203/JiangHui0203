@@ -32,20 +32,16 @@
 
 ---
 
-## 20-Second Snapshot · 快速了解我
+## Core Strengths · 核心能力与优势
 
-| | |
-|---|---|
-| **Research Focus** | Adaptive test-time reasoning, reasoning evaluation, mechanistic analysis, selective intervention |
-| **Publications** | First-author papers at **NLPCC 2026** and **《软件学报》** (Journal of Software) |
-| **Flagship Build** | [**VeriAgent**](https://github.com/JiangHui0203/veriagent) — deterministic evaluation → post-training (SFT/DPO) → verifiable delivery closed loop |
-| **Industry Background** | 3+ years processing 10M–100M+ multi-source heterogeneous data (SQL, modeling, strategy replay & delivery) |
+- **数据构建与确定性评测**：兼具 3 年百万至亿级多源异构数据治理实战与 LLM 评测经验，能独立搭建冻结基准、确定性金标、配对统计检验（McNemar / Holm）与 LLM-as-a-Judge 校准闭环，不只汇报单一 accuracy。
+- **以评促训与推理计算分配**：能把确定性评测信号反哺为 AST 去污染蒸馏、LoRA SFT / DPO 后训练以及按需 test-time compute 路由，主动识别 off-policy 过优化与 overthinking 收益边界。
+- **可验证 Agent 工程落地**：习惯将生成、确定性校验（`sqlglot` AST / 只读 SQL 探针）、三态分流与逐题 Trace 解耦，产出可复现、可审计、有完善单测覆盖的工程系统。
+- **负结果驱动的归因与实验纪律**：重视对照组设计与失败根因拆解，完整保留阴性实验与主动下线组件的复盘记录，先定义可验证问题与基线，再评估方法净收益。
 
-我关注的核心问题是：
+贯穿我产业经历、学术研究与工程实践的核心问题是：
 
 > **When should a model think more, where should additional test-time compute be spent, and how do we verify what it outputs?**
-
-我的产业经历、学术研究与工程实践沿着同一条主线演进：
 
 ```text
 Large-scale data & evaluation
@@ -121,10 +117,10 @@ Intervene selectively & deliver verifiably
 
 ---
 
-## Capabilities & Toolbox · 核心能力与技术栈
+## Toolbox · 技术栈
 
-- **Evaluation & Methodology**：rigorous baselines · frozen benchmarks · paired statistical testing (McNemar / Holm) · LLM-as-a-Judge calibration · compute accounting · negative-result & failure analysis
 - **LLM & Post-Training**：`PyTorch` · `Transformers` · `LoRA SFT / DPO` · `Reasoning & Trajectory Analysis` · `MCP` · `Hybrid RAG`
+- **Evaluation & Statistics**：`Frozen Benchmarks` · `LLM-as-a-Judge Calibration` · `Exact McNemar / Holm` · `Compute Accounting`
 - **Engineering & Data**：`Python` · `SQL / DuckDB / sqlglot` · `Linux` · `Bash` · `Git` · `OpenPAI` · `pytest`
 
 ---
