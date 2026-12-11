@@ -6,7 +6,7 @@
 
 # Hui Jiang · 姜慧
 
-**LLM Evaluation · Agent Systems · Post-Training · Research Engineering**
+**AI Data & Evaluation · Experiment Design · Eval-Driven Post-Training · Verifiable Agent**
 
 **UCAS / CASIA M.S. (2027)** · **3+ Years Industry Data Experience** · **First-Author Research in LLM Reasoning**
 
@@ -25,8 +25,8 @@
 
 <br/><br/>
 
-<strong>Open to 2027 Graduate Roles & Research Internships</strong><br/>
-<sub>LLM Evaluation · Agent Systems · Post-Training / AI Data · Research Engineer</sub>
+<strong>Open to 2027 校招与研究实习</strong><br/>
+<sub>聚焦 <b>数据构建与分析</b> · <b>大模型 / Agent 评测</b> · <b>实验设计与归因</b> · <b>以评促训（Post-Training）</b></sub>
 
 </div>
 
@@ -63,12 +63,11 @@ Intervene selectively & deliver verifiably
 
 ## Portfolio Map · 公开作品导览
 
-> **Recommended reading order:** [**VeriAgent**](https://github.com/JiangHui0203/veriagent)（核心工程代表作）→ **Selected Research**（两篇一作论文 + 在研）→ [**Homework**](https://github.com/JiangHui0203/Homework) / [**NiceRice**](https://github.com/JiangHui0203/NiceRice)
+> **Recommended reading order:** [**VeriAgent**](https://github.com/JiangHui0203/veriagent)（核心工程代表作）→ **Selected Research**（两篇一作论文 + 在研）→ [**NiceRice**](https://github.com/JiangHui0203/NiceRice)（轻量产品实践）
 
 | Work | Highlights | What It Demonstrates |
 |---|---|---|
 | [**VeriAgent**](https://github.com/JiangHui0203/veriagent) | Data Agent deterministic eval (`56.8% → 85.2%`), `Qwen3-8B` post-training (`31.8% → 50.0%`), AST/DuckDB audit receipt & routing (`67.05%`), 264 offline tests | **Evaluation · Agent · Post-Training · Engineering** |
-| [**Homework**](https://github.com/JiangHui0203/Homework) | Continuously maintained LLM / Agent / Data knowledge architecture & pattern-oriented algorithm templates | **Systems thinking · Knowledge infrastructure** |
 | [**NiceRice**](https://github.com/JiangHui0203/NiceRice) | Local-first WeChat Mini Program for multi-constraint real-world dining & schedule planning | **Product sense · End-to-end build** |
 | **RoTFuse** *(private research)* | Low-confidence triggering, same-prefix candidate exploration & compute-budgeted selective intervention | **Adaptive test-time reasoning research** |
 
@@ -150,7 +149,7 @@ My work sits at the intersection of **LLM evaluation, verifiable Agent systems, 
 - **Public flagship engineering**: [**VeriAgent**](https://github.com/JiangHui0203/veriagent) — an end-to-end deterministic evaluation (`56.8% → 85.2%`), `Qwen3-8B` post-training (`31.8% → 50.0%`), and AST/DuckDB audit-receipt delivery (`67.05%`) framework for Data Agents, backed by 264 offline unit tests and explicit negative-result analyses.
 - **First-author research**: [*More Thinking Is Not Always Better*](https://openreview.net/pdf?id=RigeZLi611) (**NLPCC 2026**) and [*Systematic Probing and Impact Analysis of Logic Neurons in LLMs*](https://www.jos.org.cn/josen/article/pdf/7704) (**Journal of Software**), plus ongoing work (**RoTFuse**) on compute-aware selective intervention during reasoning.
 
-Open to **2027 graduate roles and research internships** in LLM Evaluation, Agent Systems, Post-Training / AI Data, and Research Engineering. Feel free to reach out at [jianghui2024@ia.ac.cn](mailto:jianghui2024@ia.ac.cn).
+Open to **2027 graduate roles and research internships** focused on data-centric AI, LLM/Agent evaluation, rigorous experiment design, and eval-driven post-training. Feel free to reach out at [jianghui2024@ia.ac.cn](mailto:jianghui2024@ia.ac.cn).
 
 </details>
 
