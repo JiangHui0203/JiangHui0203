@@ -1,0 +1,8 @@
+# Local private notes - never commit to public profile repo
+someflie/
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
