@@ -34,18 +34,22 @@
   <text x="386" y="32" text-anchor="end" class="subtitle">By code volume</text>
   <text x="24" y="65" class="small">JavaScript</text>
   <rect x="122" y="56" width="200" height="8" rx="4" class="track"/>
-  <rect x="122" y="56" width="115" height="8" rx="4" fill="#0f7647"/>
-  <text x="334" y="65" class="small">57.6%</text>
+  <rect x="122" y="56" width="107" height="8" rx="4" fill="#0f7647"/>
+  <text x="334" y="65" class="small">53.9%</text>
   <text x="24" y="93" class="small">Python</text>
   <rect x="122" y="84" width="200" height="8" rx="4" class="track"/>
-  <rect x="122" y="84" width="82" height="8" rx="4" fill="#10b981"/>
-  <text x="334" y="93" class="small">41.2%</text>
-  <text x="24" y="121" class="small">Shell</text>
+  <rect x="122" y="84" width="84" height="8" rx="4" fill="#10b981"/>
+  <text x="334" y="93" class="small">42.4%</text>
+  <text x="24" y="121" class="small">Vue</text>
   <rect x="122" y="112" width="200" height="8" rx="4" class="track"/>
-  <rect x="122" y="112" width="3" height="8" rx="4" fill="#34d399"/>
-  <text x="334" y="121" class="small">1.1%</text>
-  <text x="24" y="149" class="small">Dockerfile</text>
+  <rect x="122" y="112" width="4" height="8" rx="4" fill="#34d399"/>
+  <text x="334" y="121" class="small">2.2%</text>
+  <text x="24" y="149" class="small">Shell</text>
   <rect x="122" y="140" width="200" height="8" rx="4" class="track"/>
   <rect x="122" y="140" width="3" height="8" rx="4" fill="#5eead4"/>
-  <text x="334" y="149" class="small">0.0%</text>
+  <text x="334" y="149" class="small">1.1%</text>
+  <text x="24" y="177" class="small">TypeScript</text>
+  <rect x="122" y="168" width="200" height="8" rx="4" class="track"/>
+  <rect x="122" y="168" width="3" height="8" rx="4" fill="#86efac"/>
+  <text x="334" y="177" class="small">0.3%</text>
 </svg>
