@@ -124,6 +124,8 @@
 
 - **中国科学院大学人工智能学院 / 中国科学院自动化研究所**｜硕士，2024 — 2027  
   研究方向：LLM Reasoning, Evaluation & Test-Time Computation
+  - **《软件学报》**（T1 · 第一作者 · 已录用）：[大语言模型中逻辑神经元的系统性探测与影响分析](https://www.jos.org.cn/josen/article/pdf/7704)
+  - **NLPCC 2026**（第一作者 · 已录用）：[*More Thinking Is Not Always Better: Structural and Semantic Factors of Complex Reasoning Tasks in LLMs*](https://openreview.net/pdf?id=RigeZLi611)
 - **郑州轻工业大学**｜数学与应用数学，理学学士，2017 — 2021  
   本科毕业论文获河南省优秀学士学位论文  
   全国大学生数学建模竞赛省级一等奖
