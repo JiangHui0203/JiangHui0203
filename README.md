@@ -125,7 +125,8 @@
 - **中国科学院大学人工智能学院 / 中国科学院自动化研究所**｜硕士，2024 — 2027  
   研究方向：LLM Reasoning, Evaluation & Test-Time Computation
 - **郑州轻工业大学**｜数学与应用数学，理学学士，2017 — 2021  
-  本科毕业论文获河南省优秀学士学位论文
+  本科毕业论文获河南省优秀学士学位论文  
+  全国大学生数学建模竞赛省级一等奖
 
 <details>
 <summary><b>English Summary</b></summary>
